@@ -1,0 +1,415 @@
+
+{
+  "design_system": {
+    "name": "Marketplace Mobile Design System",
+    "version": "2.1.0",
+    "brand": "Tokopedia Inspired",
+    "platform": "mobile-first",
+    "principles": [
+      "mobile-first",
+      "touch-friendly",
+      "clear-hierarchy",
+      "consistent",
+      "accessible",
+      "responsive",
+      "modular"
+    ],
+
+    "colors": {
+      "primary": "#03AC0E",
+      "primaryDark": "#028A0B",
+      "primaryLight": "#E8F5E9",
+      "primarySubtle": "#F1FDF2",
+      "secondary": "#00AA5B",
+      "success": "#03AC0E",
+      "danger": "#E53935",
+      "warning": "#FF9800",
+      "info": "#2196F3",
+      "textPrimary": "#212121",
+      "textSecondary": "#757575",
+      "textDisabled": "#BDBDBD",
+      "border": "#E0E0E0",
+      "divider": "#EEEEEE",
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "overlay": "rgba(0,0,0,0.5)"
+    },
+
+    "typography": {
+      "fontFamily": "Inter, Roboto, Arial, sans-serif",
+      "fontSize": {
+        "xs": 11,
+        "sm": 12,
+        "md": 14,
+        "lg": 16,
+        "xl": 18,
+        "2xl": 20,
+        "3xl": 24,
+        "4xl": 28
+      },
+      "fontWeight": {
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700
+      },
+      "lineHeight": {
+        "tight": 1.2,
+        "normal": 1.5,
+        "relaxed": 1.65
+      },
+      "styles": {
+        "display": {
+          "fontSize": 28,
+          "fontWeight": 700,
+          "lineHeight": 36
+        },
+        "h1": {
+          "fontSize": 24,
+          "fontWeight": 700,
+          "lineHeight": 32
+        },
+        "h2": {
+          "fontSize": 20,
+          "fontWeight": 700,
+          "lineHeight": 28
+        },
+        "h3": {
+          "fontSize": 18,
+          "fontWeight": 600,
+          "lineHeight": 24
+        },
+        "h4": {
+          "fontSize": 16,
+          "fontWeight": 600,
+          "lineHeight": 24
+        },
+        "body": {
+          "fontSize": 14,
+          "fontWeight": 400,
+          "lineHeight": 22
+        },
+        "bodySmall": {
+          "fontSize": 12,
+          "fontWeight": 400,
+          "lineHeight": 18
+        },
+        "caption": {
+          "fontSize": 11,
+          "fontWeight": 400,
+          "lineHeight": 16
+        },
+        "button": {
+          "fontSize": 14,
+          "fontWeight": 600,
+          "lineHeight": 20
+        },
+        "price": {
+          "fontSize": 20,
+          "fontWeight": 700,
+          "lineHeight": 26
+        }
+      }
+    },
+
+    "spacing": {
+      "0": 0,
+      "1": 4,
+      "2": 8,
+      "3": 12,
+      "4": 16,
+      "5": 20,
+      "6": 24,
+      "8": 32,
+      "10": 40,
+      "12": 48,
+      "16": 64
+    },
+
+    "radius": {
+      "none": 0,
+      "sm": 4,
+      "md": 8,
+      "lg": 12,
+      "xl": 16,
+      "2xl": 20,
+      "full": 999
+    },
+
+    "elevation": {
+      "none": "none",
+      "sm": "0 1px 2px rgba(0,0,0,0.08)",
+      "md": "0 2px 8px rgba(0,0,0,0.10)",
+      "lg": "0 4px 16px rgba(0,0,0,0.12)",
+      "sticky": "0 -2px 8px rgba(0,0,0,0.08)"
+    },
+
+    "layout": {
+      "mobile": {
+        "minWidth": 320,
+        "maxWidth": 767,
+        "columns": 1,
+        "pagePadding": 16,
+        "sectionGap": 16,
+        "largeSectionGap": 24
+      },
+      "tablet": {
+        "minWidth": 768,
+        "maxWidth": 1023,
+        "columns": 2,
+        "pagePadding": 24
+      },
+      "desktop": {
+        "minWidth": 1024,
+        "columns": 12,
+        "pagePadding": 32,
+        "contentMaxWidth": 1200
+      },
+      "breakpoints": {
+        "xs": 320,
+        "sm": 360,
+        "md": 480,
+        "lg": 768,
+        "xl": 1024,
+        "2xl": 1280
+      }
+    },
+
+    "components": {
+      "header": {
+        "height": 56,
+        "paddingX": 16,
+        "position": "sticky",
+        "zIndex": 100
+      },
+      "searchBar": {
+        "height": 40,
+        "radius": 20,
+        "paddingX": 12,
+        "iconSize": 20
+      },
+      "button": {
+        "height": {
+          "sm": 32,
+          "md": 40,
+          "lg": 48
+        },
+        "radius": 8,
+        "minTouchTarget": 44,
+        "paddingX": 16
+      },
+      "input": {
+        "height": 48,
+        "radius": 8,
+        "paddingX": 12,
+        "borderWidth": 1
+      },
+      "card": {
+        "padding": 16,
+        "radius": 12,
+        "borderWidth": 1
+      },
+      "productImage": {
+        "ratio": "1:1",
+        "radius": 8
+      },
+      "avatar": {
+        "sm": 32,
+        "md": 40,
+        "lg": 48
+      },
+      "iconButton": {
+        "size": 44,
+        "iconSize": 20
+      },
+      "quantityStepper": {
+        "height": 36,
+        "buttonWidth": 36,
+        "radius": 8
+      },
+      "bottomAction": {
+        "minHeight": 64,
+        "paddingX": 16,
+        "paddingY": 12,
+        "position": "fixed",
+        "safeAreaBottom": true
+      },
+      "modal": {
+        "radiusTop": 20,
+        "maxHeight": "90vh"
+      },
+      "drawer": {
+        "radiusTop": 16,
+        "maxHeight": "85vh"
+      },
+      "toast": {
+        "minHeight": 48,
+        "radius": 8
+      },
+      "divider": {
+        "height": 1,
+        "color": "divider"
+      }
+    },
+
+    "buttons": {
+      "variants": [
+        "primary",
+        "secondary",
+        "tertiary",
+        "danger",
+        "disabled",
+        "loading"
+      ],
+      "primary": {
+        "background": "primary",
+        "text": "#FFFFFF"
+      },
+      "secondary": {
+        "background": "background",
+        "border": "primary",
+        "text": "primary"
+      },
+      "tertiary": {
+        "background": "transparent",
+        "text": "primary"
+      },
+      "danger": {
+        "background": "danger",
+        "text": "#FFFFFF"
+      },
+      "disabled": {
+        "background": "#F5F5F5",
+        "text": "#BDBDBD"
+      }
+    },
+
+    "productCard": {
+      "imageRatio": "1:1",
+      "imageFit": "contain",
+      "padding": 8,
+      "titleMaxLines": 2,
+      "showPrice": true,
+      "showRating": true,
+      "showSoldCount": true,
+      "showDiscount": true,
+      "showShippingBadge": true
+    },
+
+    "pages": {
+      "ProductDetailPages": {
+        "layout": "single-column",
+        "galleryRatio": "1:1",
+        "galleryPagination": "dots",
+        "titleMaxLines": 3,
+        "priceEmphasis": "high",
+        "variantStyle": "chips",
+        "quantityStyle": "stepper",
+        "descriptionExpandable": true,
+        "reviewPreview": true,
+        "actionBar": {
+          "position": "sticky-bottom",
+          "actions": [
+            "chat",
+            "add-to-cart",
+            "buy-now"
+          ]
+        }
+      },
+
+      "CartPages": {
+        "layout": "single-column",
+        "groupBy": "seller",
+        "selectAll": true,
+        "itemImageSize": 88,
+        "itemImageRatio": "1:1",
+        "quantityStyle": "stepper",
+        "voucherEnabled": true,
+        "shippingEstimatorEnabled": true,
+        "actionBar": {
+          "position": "sticky-bottom",
+          "showTotal": true,
+          "showCheckoutButton": true
+        }
+      },
+
+      "CheckoutPages": {
+        "layout": "single-column",
+        "addressStyle": "card",
+        "groupBy": "seller",
+        "itemImageSize": 72,
+        "shippingStyle": "selectable-card",
+        "paymentStyle": "radio-list",
+        "voucherEnabled": true,
+        "orderSummary": {
+          "showSubtotal": true,
+          "showShipping": true,
+          "showDiscount": true,
+          "showTotal": true
+        },
+        "actionBar": {
+          "position": "sticky-bottom",
+          "showTotal": true,
+          "buttonLabel": "Buat Pesanan"
+        }
+      }
+    },
+
+    "interaction": {
+      "states": [
+        "default",
+        "hover",
+        "pressed",
+        "focus",
+        "selected",
+        "disabled",
+        "loading",
+        "success",
+        "error"
+      ],
+      "transitions": {
+        "fast": "120ms",
+        "normal": "200ms",
+        "slow": "300ms",
+        "easing": "ease-in-out"
+      },
+      "feedback": {
+        "button": "pressed-state",
+        "cartAction": "toast",
+        "voucher": "success-or-error",
+        "paymentSelection": "radio-state",
+        "formValidation": "inline-error",
+        "loading": "skeleton-or-spinner"
+      }
+    },
+
+    "accessibility": {
+      "minimumTouchTarget": 44,
+      "contrastRatio": {
+        "bodyText": "4.5:1",
+        "largeText": "3:1",
+        "uiElements": "3:1"
+      },
+      "fontScaling": true,
+      "semanticLabels": true,
+      "keyboardNavigation": true,
+      "focusVisible": true,
+      "colorNotOnlyIndicator": true,
+      "reducedMotion": true,
+      "imageAlt": true
+    },
+
+    "assets": {
+      "iconStyle": "outlined",
+      "iconLibrary": "Lucide",
+      "defaultIconSize": 20,
+      "smallIconSize": 16,
+      "largeIconSize": 24,
+      "imageFormat": [
+        "webp",
+        "avif"
+      ],
+      "imageLoading": "lazy"
+    }
+  }
+}
